@@ -6,8 +6,8 @@ def subtract(a, b):
     return a - b
 
 
-def multiply(a, b):
-    return a * m
+def multiply(a, g):
+    return a * b
 
 
 def divide(a, b):
